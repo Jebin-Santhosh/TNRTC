@@ -164,7 +164,7 @@ export default function ContactPage() {
               <div className="bg-[#FACC15]/20 p-3 rounded-xl">📍</div>
               <div>
                 <p className="text-white font-semibold">TNRTC Office Location</p>
-                <p className="text-gray-300 text-sm">8041, TNRTC Bus Stand, ThalaiNagaram</p>
+                <p className="text-gray-300 text-sm">No. 7295, TNRTC Office, Papanasam, ThalaiNagaram</p>
               </div>
             </div>
 
@@ -172,8 +172,8 @@ export default function ContactPage() {
               <div className="bg-[#FACC15]/20 p-3 rounded-xl">📞</div>
               <div>
                 <p className="text-white font-semibold">Contact</p>
-                <a href="tel:6803" className="text-gray-300 hover:text-[#FACC15]">
-                  6803
+                <a href="tel:2202" className="text-gray-300 hover:text-[#FACC15]">
+                  2202
                 </a>
               </div>
             </div>
